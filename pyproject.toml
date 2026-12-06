@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vuln-report-checker"
+version = "1.0.0"
+description = "Defensive validator and scorer for vulnerability disclosure reports (offline, stdlib only)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Marcelo Sampaio" }]
+keywords = ["security", "bug-bounty", "vulnerability-disclosure", "defensive"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+vuln-report-checker = "report_checker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Sampaio12/vuln-report-checker"
+
+[tool.setuptools.packages.find]
+include = ["report_checker*"]
