@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note: this project was inspired by Claude-BugHunter by elementalsouls /
-Sachin Sharma (https://github.com/elementalsouls/Claude-BugHunter), which is
-also released under the MIT License. No code or text was copied from it;
-this is an independent, defensive re-implementation.
