@@ -1,0 +1,4 @@
+# Authorized targets for the demo — example.com only.
+# Add a target here ONLY with written authorization.
+example.com
+https://example.com

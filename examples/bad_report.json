@@ -1,0 +1,1 @@
+{"affected_asset":"https://victim-site.example","evidence":[],"impact":"bad","remediation":"fix it","scope":"I just tested it, no permission needed","steps_to_reproduce":["I hacked it"],"title":"bug","vulnerability_class":"something-weird"}
